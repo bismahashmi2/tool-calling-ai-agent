@@ -1,4 +1,4 @@
-#Tool-Calling AI Agent
+# Tool-Calling AI Agent
 
 A beginner AI agent project built using Gemini and OpenAI Agents SDK concepts.
 
@@ -17,7 +17,7 @@ The agent can:
 
 
 
-##Features
+## Features
 
 
 
@@ -35,7 +35,7 @@ The agent can:
 
 
 
-##Tools Used
+## Tools Used
 
 
 
@@ -49,7 +49,7 @@ The agent can:
 
 
 
-##Example Query
+## Example Query
 
 
 
@@ -59,7 +59,7 @@ Add 6 and 6 then multiply by 2
 
 
 
-##Example Output
+## Example Output
 
 
 
@@ -71,7 +71,7 @@ Add 6 and 6 then multiply by 2
 
 
 
-##Project Structure
+## Project Structure
 
 
 
@@ -97,23 +97,23 @@ src/
 
 
 
-##Setup
+## Setup
 
 
 
-#Install Dependencies
+# Install Dependencies
 
 uv sync
 
 
 
-#Run the Project
+# Run the Project
 
 uv run python src/main.py
 
 
 
-#Environment Variables
+# Environment Variables
 
 
 
